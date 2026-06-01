@@ -1,0 +1,34 @@
+{
+  "placeholderImages": [
+    {
+      "id": "team-member-1",
+      "description": "Team member 1 portrait",
+      "imageUrl": "/images/new-member-1234.jpg",
+      "imageHint": "portrait person"
+    },
+    {
+      "id": "team-member-2",
+      "description": "Team member 2 portrait",
+      "imageUrl": "/images/team-member-2.jpg",
+      "imageHint": "portrait person"
+    },
+    {
+      "id": "team-member-3",
+      "description": "Team member 3 portrait",
+      "imageUrl": "/images/team-member-3.jpg",
+      "imageHint": "portrait person"
+    },
+    {
+      "id": "team-member-4",
+      "description": "Team member 4 portrait",
+      "imageUrl": "/images/team-member-4.jpg",
+      "imageHint": "portrait person"
+    },
+    {
+      "id": "team-member-5",
+      "description": "Team member 5 portrait",
+      "imageUrl": "/images/team-member-5.jpg",
+      "imageHint": "portrait person"
+    }
+  ]
+}
